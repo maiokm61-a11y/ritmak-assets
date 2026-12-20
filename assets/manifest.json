@@ -1,0 +1,305 @@
+{
+  "bondok": {
+    "idle": {
+      "path": "assets/bondok/bondok-idle.webp",
+      "width": 354,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1495,
+      "isLoop": true
+    },
+    "walk": {
+      "path": "assets/bondok/bondok-walk.webp",
+      "width": 354,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1266,
+      "isLoop": true
+    },
+    "knock": {
+      "path": "assets/bondok/bondok-knock.webp",
+      "width": 354,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1427,
+      "isLoop": false
+    },
+    "tap": {
+      "path": "assets/bondok/bondok-tap.webp",
+      "width": 354,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1392,
+      "isLoop": false
+    },
+    "talk": {
+      "path": "assets/bondok/bondok-talk.webp",
+      "width": 354,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1491,
+      "isLoop": true
+    },
+    "eat": {
+      "path": "assets/bondok/bondok-eat.webp",
+      "width": 354,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1367,
+      "isLoop": false
+    },
+    "drink": {
+      "path": "assets/bondok/bondok-drink.webp",
+      "width": 354,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1417,
+      "isLoop": false
+    },
+    "hungry": {
+      "path": "assets/bondok/bondok-hungry.webp",
+      "width": 354,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1406,
+      "isLoop": true
+    },
+    "thirsty": {
+      "path": "assets/bondok/bondok-thirsty.webp",
+      "width": 354,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1408,
+      "isLoop": true
+    },
+    "fasting": {
+      "path": "assets/bondok/bondok-fasting.webp",
+      "width": 354,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1392,
+      "isLoop": true
+    },
+    "angry": {
+      "path": "assets/bondok/bondok-angry.webp",
+      "width": 354,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1352,
+      "isLoop": true
+    }
+  },
+  "bondoka": {
+    "idle": {
+      "path": "assets/bondoka/bondoka-idle.webp",
+      "width": 359,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1368,
+      "isLoop": true
+    },
+    "walk": {
+      "path": "assets/bondoka/bondoka-walk.webp",
+      "width": 359,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1202,
+      "isLoop": true
+    },
+    "knock": {
+      "path": "assets/bondoka/bondoka-knock.webp",
+      "width": 359,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1467,
+      "isLoop": false
+    },
+    "tap": {
+      "path": "assets/bondoka/bondoka-tap.webp",
+      "width": 359,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1409,
+      "isLoop": false
+    },
+    "talk": {
+      "path": "assets/bondoka/bondoka-talk.webp",
+      "width": 359,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1450,
+      "isLoop": true
+    },
+    "eat": {
+      "path": "assets/bondoka/bondoka-eat.webp",
+      "width": 359,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1376,
+      "isLoop": false
+    },
+    "drink": {
+      "path": "assets/bondoka/bondoka-drink.webp",
+      "width": 359,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1432,
+      "isLoop": false
+    },
+    "hungry": {
+      "path": "assets/bondoka/bondoka-hungry.webp",
+      "width": 359,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1339,
+      "isLoop": true
+    },
+    "thirsty": {
+      "path": "assets/bondoka/bondoka-thirsty.webp",
+      "width": 359,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1320,
+      "isLoop": true
+    },
+    "fasting": {
+      "path": "assets/bondoka/bondoka-fasting.webp",
+      "width": 359,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1355,
+      "isLoop": true
+    },
+    "angry": {
+      "path": "assets/bondoka/bondoka-angry.webp",
+      "width": 359,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1380,
+      "isLoop": true
+    }
+  },
+  "antar": {
+    "idle": {
+      "path": "assets/antar/antar-idle.webp",
+      "width": 367,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1357,
+      "isLoop": true
+    },
+    "walk": {
+      "path": "assets/antar/antar-walk.webp",
+      "width": 367,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 944,
+      "isLoop": true
+    },
+    "knock": {
+      "path": "assets/antar/antar-knock.webp",
+      "width": 367,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1211,
+      "isLoop": false
+    },
+    "tap": {
+      "path": "assets/antar/antar-tap.webp",
+      "width": 367,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1456,
+      "isLoop": false
+    },
+    "talk": {
+      "path": "assets/antar/antar-talk.webp",
+      "width": 367,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1173,
+      "isLoop": true
+    },
+    "eat": {
+      "path": "assets/antar/antar-eat.webp",
+      "width": 367,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1204,
+      "isLoop": false
+    },
+    "drink": {
+      "path": "assets/antar/antar-drink.webp",
+      "width": 367,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1380,
+      "isLoop": false
+    },
+    "hungry": {
+      "path": "assets/antar/antar-hungry.webp",
+      "width": 367,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1320,
+      "isLoop": true
+    },
+    "thirsty": {
+      "path": "assets/antar/antar-thirsty.webp",
+      "width": 367,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1277,
+      "isLoop": true
+    },
+    "fasting": {
+      "path": "assets/antar/antar-fasting.webp",
+      "width": 367,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1114,
+      "isLoop": true
+    },
+    "angry": {
+      "path": "assets/antar/antar-angry.webp",
+      "width": 367,
+      "height": 384,
+      "frames": 96,
+      "durationMs": 8000,
+      "sizeKb": 1396,
+      "isLoop": true
+    }
+  }
+}
